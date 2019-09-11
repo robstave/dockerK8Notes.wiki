@@ -9,8 +9,6 @@
 ### Mongo Related
 * [Getting Started With MongoDB As A Docker Container Deployment](https://www.thepolyglotdeveloper.com/2019/01/getting-started-mongodb-docker-container-deployment/) simple spin up a db
 * [Deploy Mongo with local volume](https://www.thachmai.info/2015/04/30/running-mongodb-container/)
+* [Dockerize a Node.js app connected to MongoDb](https://dev.to/vguleaev/dockerize-a-node-js-app-connected-to-mongodb-5bp1) - Dockerize a node/mongo app.  room for improvement, but good start.
 
-
-tosort
-
-https://dev.to/vguleaev/dockerize-a-node-js-app-connected-to-mongodb-5bp1 https://t.co/Ln9LZZq4Mu
+ 
